@@ -13,7 +13,7 @@ function App() {
     try {
 
       const response = await fetch(
-        `https://v6.exchangerate-api.com/v6/YOUR_API_KEY/latest/${fromCurrency}`
+         `https://v6.exchangerate-api.com/v6/ddfa48c43dbf2604783fda0a/latest/${fromCurrency}`
         
         // 🔴 Yaha API KEY daalo
         // Example:
